@@ -11,11 +11,11 @@ public:
         int plusTwo = 0;
         int plusOne = 0;
 
-    
+        int previousValue = maxVal + 1;
         for(auto itr = count.rbegin(); itr != count.rend(); itr = next(itr)){
             int curVal = itr->first * itr->second;
 
-            if(!count.contains(itr->first + 1)){
+            if(previousValue != itr->first + 1){
                 plusTwo = plusOne;
             }
 
@@ -24,6 +24,7 @@ public:
             
             plusTwo = plusOne;
             plusOne = max(use, dontUse);
+            previousValue = itr->first;
         }
 
         return plusOne;
