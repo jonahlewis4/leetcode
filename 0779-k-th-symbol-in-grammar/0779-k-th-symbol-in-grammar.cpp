@@ -2,7 +2,7 @@ class Solution {
 public:
     int kthGrammar(int n, int k) {
         unsigned int l = 1;
-        unsigned int r = 1 << (n-1);
+        unsigned int r = (unsigned int)1 << (n-1);
 
         int digit = 0;
         while(l != r) {
