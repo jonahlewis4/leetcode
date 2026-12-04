@@ -12,10 +12,7 @@ class Solution {
 public:
     int numComponents(ListNode* head, vector<int>& nums) {
         int res = 0;
-        unordered_set<int> whitelist;
-        for(int i : nums) {
-            whitelist.insert(i);
-        }
+        unordered_set<int> whitelist(nums.begin(), nums.end());
 
         bool previousWasIn = false;
         for(ListNode* cur = head; cur != nullptr; cur = cur->next) {
