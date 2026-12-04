@@ -251,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0806-number-of-lines-to-write-string](https://github.com/jonahlewis4/leetcode/tree/master/0806-number-of-lines-to-write-string) |
 | [0816-design-hashset](https://github.com/jonahlewis4/leetcode/tree/master/0816-design-hashset) |
 | [0817-design-hashmap](https://github.com/jonahlewis4/leetcode/tree/master/0817-design-hashmap) |
+| [0817-linked-list-components](https://github.com/jonahlewis4/leetcode/tree/main/0817-linked-list-components/) | Medium |
 | [0819-most-common-word](https://github.com/jonahlewis4/leetcode/tree/main/0819-most-common-word/) | Easy |
 | [0822-unique-morse-code-words](https://github.com/jonahlewis4/leetcode/tree/master/0822-unique-morse-code-words) |
 | [0854-making-a-large-island](https://github.com/jonahlewis4/leetcode/tree/master/0854-making-a-large-island) |
@@ -1005,6 +1006,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0791-custom-sort-string](https://github.com/jonahlewis4/leetcode/tree/main/0791-custom-sort-string/) | Medium |
 | [0816-design-hashset](https://github.com/jonahlewis4/leetcode/tree/master/0816-design-hashset) |
 | [0817-design-hashmap](https://github.com/jonahlewis4/leetcode/tree/master/0817-design-hashmap) |
+| [0817-linked-list-components](https://github.com/jonahlewis4/leetcode/tree/main/0817-linked-list-components/) | Medium |
 | [0819-most-common-word](https://github.com/jonahlewis4/leetcode/tree/main/0819-most-common-word/) | Easy |
 | [0822-unique-morse-code-words](https://github.com/jonahlewis4/leetcode/tree/master/0822-unique-morse-code-words) |
 | [0876-hand-of-straights](https://github.com/jonahlewis4/leetcode/tree/master/0876-hand-of-straights) |
@@ -2488,6 +2490,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0725-split-linked-list-in-parts](https://github.com/jonahlewis4/leetcode/tree/main/0725-split-linked-list-in-parts/) | Medium |
 | [0816-design-hashset](https://github.com/jonahlewis4/leetcode/tree/master/0816-design-hashset) |
 | [0817-design-hashmap](https://github.com/jonahlewis4/leetcode/tree/master/0817-design-hashmap) |
+| [0817-linked-list-components](https://github.com/jonahlewis4/leetcode/tree/main/0817-linked-list-components/) | Medium |
 | [1411-convert-binary-number-in-a-linked-list-to-integer](https://github.com/jonahlewis4/leetcode/tree/master/1411-convert-binary-number-in-a-linked-list-to-integer) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/jonahlewis4/leetcode/tree/main/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/) | Medium |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/jonahlewis4/leetcode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
