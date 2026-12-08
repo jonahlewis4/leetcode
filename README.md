@@ -676,6 +676,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0747-min-cost-climbing-stairs](https://github.com/jonahlewis4/leetcode/tree/master/0747-min-cost-climbing-stairs) |
 | [0788-rotated-digits](https://github.com/jonahlewis4/leetcode/tree/master/0788-rotated-digits) |
 | [0803-cheapest-flights-within-k-stops](https://github.com/jonahlewis4/leetcode/tree/master/0803-cheapest-flights-within-k-stops) |
+| [0808-soup-servings](https://github.com/jonahlewis4/leetcode/tree/main/0808-soup-servings/) | Medium |
 | [0845-longest-mountain-in-array](https://github.com/jonahlewis4/leetcode/tree/main/0845-longest-mountain-in-array/) | Medium |
 | [0867-new-21-game](https://github.com/jonahlewis4/leetcode/tree/master/0867-new-21-game) |
 | [0868-push-dominoes](https://github.com/jonahlewis4/leetcode/tree/master/0868-push-dominoes) |
@@ -1184,6 +1185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0779-k-th-symbol-in-grammar](https://github.com/jonahlewis4/leetcode/tree/main/0779-k-th-symbol-in-grammar/) | Medium |
 | [0781-rabbits-in-forest](https://github.com/jonahlewis4/leetcode/tree/main/0781-rabbits-in-forest/) | Medium |
 | [0788-rotated-digits](https://github.com/jonahlewis4/leetcode/tree/master/0788-rotated-digits) |
+| [0808-soup-servings](https://github.com/jonahlewis4/leetcode/tree/main/0808-soup-servings/) | Medium |
 | [0867-new-21-game](https://github.com/jonahlewis4/leetcode/tree/master/0867-new-21-game) |
 | [0900-reordered-power-of-2](https://github.com/jonahlewis4/leetcode/tree/master/0900-reordered-power-of-2) |
 | [0908-smallest-range-i](https://github.com/jonahlewis4/leetcode/tree/master/0908-smallest-range-i) |
@@ -2876,6 +2878,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0470-implement-rand10-using-rand7](https://github.com/jonahlewis4/leetcode/tree/main/0470-implement-rand10-using-rand7/) | Medium |
+| [0808-soup-servings](https://github.com/jonahlewis4/leetcode/tree/main/0808-soup-servings/) | Medium |
 | [0867-new-21-game](https://github.com/jonahlewis4/leetcode/tree/master/0867-new-21-game) |
 ## Game Theory
 | Problem Name | Difficulty |
