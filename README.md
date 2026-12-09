@@ -246,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0772-construct-quad-tree](https://github.com/jonahlewis4/leetcode/tree/master/0772-construct-quad-tree) |
 | [0780-max-chunks-to-make-sorted](https://github.com/jonahlewis4/leetcode/tree/master/0780-max-chunks-to-make-sorted) |
 | [0781-rabbits-in-forest](https://github.com/jonahlewis4/leetcode/tree/main/0781-rabbits-in-forest/) | Medium |
+| [0789-escape-the-ghosts](https://github.com/jonahlewis4/leetcode/tree/main/0789-escape-the-ghosts/) | Medium |
 | [0792-binary-search](https://github.com/jonahlewis4/leetcode/tree/master/0792-binary-search) |
 | [0794-swim-in-rising-water](https://github.com/jonahlewis4/leetcode/tree/master/0794-swim-in-rising-water) |
 | [0806-number-of-lines-to-write-string](https://github.com/jonahlewis4/leetcode/tree/master/0806-number-of-lines-to-write-string) |
@@ -1185,6 +1186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0779-k-th-symbol-in-grammar](https://github.com/jonahlewis4/leetcode/tree/main/0779-k-th-symbol-in-grammar/) | Medium |
 | [0781-rabbits-in-forest](https://github.com/jonahlewis4/leetcode/tree/main/0781-rabbits-in-forest/) | Medium |
 | [0788-rotated-digits](https://github.com/jonahlewis4/leetcode/tree/master/0788-rotated-digits) |
+| [0789-escape-the-ghosts](https://github.com/jonahlewis4/leetcode/tree/main/0789-escape-the-ghosts/) | Medium |
 | [0808-soup-servings](https://github.com/jonahlewis4/leetcode/tree/main/0808-soup-servings/) | Medium |
 | [0867-new-21-game](https://github.com/jonahlewis4/leetcode/tree/master/0867-new-21-game) |
 | [0900-reordered-power-of-2](https://github.com/jonahlewis4/leetcode/tree/master/0900-reordered-power-of-2) |
