@@ -679,6 +679,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0747-min-cost-climbing-stairs](https://github.com/jonahlewis4/leetcode/tree/master/0747-min-cost-climbing-stairs) |
 | [0764-largest-plus-sign](https://github.com/jonahlewis4/leetcode/tree/main/0764-largest-plus-sign/) | Medium |
 | [0788-rotated-digits](https://github.com/jonahlewis4/leetcode/tree/master/0788-rotated-digits) |
+| [0799-champagne-tower](https://github.com/jonahlewis4/leetcode/tree/main/0799-champagne-tower/) | Medium |
 | [0803-cheapest-flights-within-k-stops](https://github.com/jonahlewis4/leetcode/tree/master/0803-cheapest-flights-within-k-stops) |
 | [0808-soup-servings](https://github.com/jonahlewis4/leetcode/tree/main/0808-soup-servings/) | Medium |
 | [0845-longest-mountain-in-array](https://github.com/jonahlewis4/leetcode/tree/main/0845-longest-mountain-in-array/) | Medium |
