@@ -481,6 +481,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3904-smallest-stable-index-ii](https://github.com/jonahlewis4/leetcode/tree/main/3904-smallest-stable-index-ii/) | Medium |
 | [3974-xor-after-range-multiplication-queries-i](https://github.com/jonahlewis4/leetcode/tree/master/3974-xor-after-range-multiplication-queries-i) |
 | [3980-best-time-to-buy-and-sell-stock-using-strategy](https://github.com/jonahlewis4/leetcode/tree/master/3980-best-time-to-buy-and-sell-stock-using-strategy) |
+| [4034-minimum-bishop-moves-to-reach-target](https://github.com/jonahlewis4/leetcode/tree/main/4034-minimum-bishop-moves-to-reach-target/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1283,6 +1284,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3754-maximum-manhattan-distance-after-k-changes](https://github.com/jonahlewis4/leetcode/tree/master/3754-maximum-manhattan-distance-after-k-changes) |
 | [3830-find-closest-person](https://github.com/jonahlewis4/leetcode/tree/master/3830-find-closest-person) |
 | [3870-count-commas-in-range](https://github.com/jonahlewis4/leetcode/tree/master/3870-count-commas-in-range) |
+| [4034-minimum-bishop-moves-to-reach-target](https://github.com/jonahlewis4/leetcode/tree/main/4034-minimum-bishop-moves-to-reach-target/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
