@@ -6,7 +6,7 @@ public:
             dp[0][i] = 0;
         }
 
-        priority_queue<vector<int>, vector<vector<int>>, greater<>> pq;
+        priority_queue<array<int, 3>, vector<array<int, 3>>, greater<>> pq;
 
         //path length, consec, current node. 
         pq.push({0, 1, 0});
@@ -20,7 +20,7 @@ public:
         }
 
         while(!pq.empty()) {
-            vector<int> v = pq.top();
+            array<int, 3> v = pq.top();
             pq.pop();
             int length = v.front();
             int streak = v[1];
