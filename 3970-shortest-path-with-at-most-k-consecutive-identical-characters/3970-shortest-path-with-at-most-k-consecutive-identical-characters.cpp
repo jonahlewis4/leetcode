@@ -25,6 +25,9 @@ public:
             int length = v.front();
             int streak = v[1];
             int node = v.back();
+            if(dp[node][streak - 1] < length) {
+                continue;
+            }
             if(node == n - 1){
                 return length;
             }
