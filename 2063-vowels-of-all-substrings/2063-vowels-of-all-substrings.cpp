@@ -1,7 +1,6 @@
 class Solution {
 public:
     long long countVowels(string word) {
-        int vCount = 0;
         long long res = 0;
         unordered_set<char> vowels = {
             'a',
