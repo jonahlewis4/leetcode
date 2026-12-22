@@ -1289,6 +1289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3682-count-the-number-of-arrays-with-k-matching-adjacent-elements](https://github.com/jonahlewis4/leetcode/tree/master/3682-count-the-number-of-arrays-with-k-matching-adjacent-elements) |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/jonahlewis4/leetcode/tree/master/3726-remove-zeros-in-decimal-representation) |
 | [3754-maximum-manhattan-distance-after-k-changes](https://github.com/jonahlewis4/leetcode/tree/master/3754-maximum-manhattan-distance-after-k-changes) |
+| [3765-complete-prime-number](https://github.com/jonahlewis4/leetcode/tree/master/3765-complete-prime-number) |
 | [3830-find-closest-person](https://github.com/jonahlewis4/leetcode/tree/master/3830-find-closest-person) |
 | [3870-count-commas-in-range](https://github.com/jonahlewis4/leetcode/tree/master/3870-count-commas-in-range) |
 | [4034-minimum-bishop-moves-to-reach-target](https://github.com/jonahlewis4/leetcode/tree/main/4034-minimum-bishop-moves-to-reach-target/) | Medium |
@@ -2614,6 +2615,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3683-find-the-lexicographically-largest-string-from-the-box-i](https://github.com/jonahlewis4/leetcode/tree/master/3683-find-the-lexicographically-largest-string-from-the-box-i) |
 | [3741-reschedule-meetings-for-maximum-free-time-ii](https://github.com/jonahlewis4/leetcode/tree/master/3741-reschedule-meetings-for-maximum-free-time-ii) |
 | [3761-maximum-difference-between-even-and-odd-frequency-ii](https://github.com/jonahlewis4/leetcode/tree/master/3761-maximum-difference-between-even-and-odd-frequency-ii) |
+| [3765-complete-prime-number](https://github.com/jonahlewis4/leetcode/tree/master/3765-complete-prime-number) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -2759,6 +2761,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1585-the-kth-factor-of-n](https://github.com/jonahlewis4/leetcode/tree/master/1585-the-kth-factor-of-n) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/jonahlewis4/leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2413-smallest-even-multiple](https://github.com/jonahlewis4/leetcode/tree/master/2413-smallest-even-multiple) |
+| [3765-complete-prime-number](https://github.com/jonahlewis4/leetcode/tree/master/3765-complete-prime-number) |
 ## Binary Indexed Tree
 |  |
 | ------- |
