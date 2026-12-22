@@ -7,7 +7,7 @@ public:
         int remainingCols = n;
         long long res = 0;
 
-        for (int i = queries.size() - 1; i >= 0; --i) {
+        for (int i = queries.size() - 1; i >= 0; i--) {
             int type = queries[i][0];
             int index = queries[i][1];
             long long val = queries[i][2];
