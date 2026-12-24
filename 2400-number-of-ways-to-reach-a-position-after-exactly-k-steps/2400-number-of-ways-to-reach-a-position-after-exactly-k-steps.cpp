@@ -1,35 +1,77 @@
 class Solution {
     unordered_map<int, unordered_map<int, int>> map;
     int MOD = (int)1e9+7;
+    long long modPow(int base, int pow) {
+        int res = 1;
+        long long xPow = base;
+        while(pow > 0) {
+            if(pow % 2) {
+                res = (res * xPow) % MOD;
+            }
+            xPow = (xPow * xPow) % MOD;
+            pow /= 2;
+        }
+        return res;
+    }
 public:
+    int ncr(int n, int r) {
+        int rCount = 1;
+        int nRCount = 1;  
+
+        r = min(r, n - r);
+
+        long long numerator = 1;
+        long long denominator = 1;
+        int big = n;
+        int small = 1;
+        while(small <= r) {
+            cout<<"small: "<<small<<endl;
+            numerator *= big;
+            big--;
+            denominator *= small;
+            small++;
+            numerator %= MOD;
+            denominator %= MOD;
+        }
+
+        return (numerator * modPow(denominator, MOD-2))%MOD;
+
+    }
     int numberOfWays(int startPos, int endPos, int k) {
-        int startDelta = endPos - startPos;
-        if(abs(startDelta) > k) {
+        //combinatorics
+        int delta = endPos - startPos;
+        int res = 0;
+        //how many ways to reach delta given K.
+        delta = abs(delta);
+
+        if(delta > k) {
             return 0;
         }
-        int lowerBound = endPos - k;
-        int upperBound = endPos + k;
-        int rangeSize = upperBound - lowerBound + 1;
-        int zeroIndex = k;
 
-        //need to calculate deltas from lowerBound to upperBound
-        //delta n = previous + next of lower k = left + right
+        int midway = k;
+        int additions = midway + delta;
+        int subtractions = midway - delta;
 
-        vector<int> prev(rangeSize, 0);
-        vector<int> cur(rangeSize, 0);
-        prev[zeroIndex] = 1;
-        for(int i = 1; i <= k; i++) {
-            for(int j = 0; j <= i; j++) {
-                int l = zeroIndex - j;
-                int r = zeroIndex + j;
-
-                cur[l] = ((l - 1 >= 0 ? prev[l-1] % MOD : 0) + 
-                                      prev[l+1] % MOD)%MOD;
-                cur[r] = ((r + 1 < cur.size() ? prev[r+1] % MOD : 0) + 
-                                              prev[r-1] % MOD)%MOD;
-            }
-            prev = cur;
+        if(additions % 2 == 1 || subtractions % 2 == 1) {
+            return 0;
         }
-        return prev[startDelta + zeroIndex];
+
+        additions /= 2;
+        subtractions /= 2;
+
+
+
+        //how many ways can you switch up additions and subtractions? 
+        //additions = 7
+        //substracations = 3
+        // _ + _ + _ + _  + _
+        int buckets = additions + 1;
+        int items = subtractions;
+        cout<<"buckets: "<<buckets<<endl;
+        cout<<"items: "<<items<<endl;
+        return ncr(items + buckets - 1, buckets - 1);
+
+
+        return res;
     }
 };
