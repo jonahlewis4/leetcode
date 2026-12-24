@@ -1,10 +1,6 @@
 class Solution {
 public:
     int maximumLength(string s) {
-        //binaryh search on answer is nlogn
-        //is there a better solution?
-
-        //3 largest run lengths
 
         array<priority_queue<int, vector<int>, greater<int>>, 26> arr;
         arr.fill({});
@@ -14,7 +10,6 @@ public:
             if(c == prev) {
                 streak++;
             } else {
-                // cout<<"pushing "<<prev<<" val "<<streak<<endl;
                 arr[prev - 'a'].push(streak);
                 if(arr[prev - 'a'].size() > 3) {
                     arr[prev - 'a'].pop();
@@ -23,7 +18,6 @@ public:
             }
             prev  = c;
         }
-        //<<"pushing "<<prev<<" val "<<streak<<endl;
         prev -= 'a';
         arr[prev].push(streak);
         if(arr[prev].size() > 3) {
@@ -36,11 +30,9 @@ public:
             priority_queue<int, vector<int>, greater<int>>& pq = arr[i];
             int localRes = -1;
             if(pq.size() == 1) {
-                //cout<<"size = 1"<<endl;
                 localRes = pq.top() - 2 > 0 ? pq.top() - 2 : -1;
             }
             if(pq.size() == 2) {
-                //cout<<"size = 2"<<endl;
                 int small = pq.top();
                 pq.pop();
                 int large = pq.top();
@@ -59,9 +51,6 @@ public:
                 int medium = pq.top();
                 pq.pop();
                 int large = pq.top();
-
-                //cout<<"size = 3"<<endl;
-                //cout<<small<<medium<<large<<endl;
                 
                 if(large == small && small == medium) {
                     localRes = large;
@@ -73,7 +62,6 @@ public:
                     localRes = large - 2;
                 }
             }
-            //cout<<"localRes for "<<(char)('a'+i)<<" "<<localRes<<endl;
             res = max(localRes, res);
 
         }
