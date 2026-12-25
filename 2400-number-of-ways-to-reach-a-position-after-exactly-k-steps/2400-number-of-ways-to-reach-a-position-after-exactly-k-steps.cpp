@@ -1,5 +1,4 @@
 class Solution {
-    unordered_map<int, unordered_map<int, int>> map;
     int MOD = (int)1e9+7;
     long long modPow(int base, int pow) {
         int res = 1;
@@ -25,7 +24,6 @@ public:
         int big = n;
         int small = 1;
         while(small <= r) {
-            cout<<"small: "<<small<<endl;
             numerator *= big;
             big--;
             denominator *= small;
@@ -67,8 +65,6 @@ public:
         // _ + _ + _ + _  + _
         int buckets = additions + 1;
         int items = subtractions;
-        cout<<"buckets: "<<buckets<<endl;
-        cout<<"items: "<<items<<endl;
         return ncr(items + buckets - 1, buckets - 1);
 
 
