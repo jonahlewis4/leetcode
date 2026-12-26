@@ -12,7 +12,8 @@ class Solution {
         //try right
         int bestScore = INT_MIN;
         int val = grid[r][c];
-        for(int rGain = 1; rGain == 1 && r + rGain < dp.size(); rGain++) {
+        int rGain = 1;
+        if(r + rGain < grid.size()) {
             int rVal = grid[r+rGain][c];
             int delta = rVal - val;
             int rScore = call(r + rGain, c, grid);
@@ -22,7 +23,8 @@ class Solution {
             int localScore = rScore + delta;
             bestScore = max(bestScore, localScore);
         }
-        for(int cGain = 1; cGain == 1 && c + cGain < dp.front().size(); cGain++){
+        int cGain = 1;
+        if( c + cGain < dp.front().size() ){
             int cVal = grid[r][c+cGain];
             int delta = cVal - val;
             int cScore = call(r, c+cGain, grid);
