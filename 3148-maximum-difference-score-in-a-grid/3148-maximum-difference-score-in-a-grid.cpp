@@ -1,52 +1,55 @@
 class Solution {
-    vector<vector<int>> dp;
-    int call(int r, int c, vector<vector<int>>& grid) {
-        if(r >= dp.size() || c >= dp.front().size()) {
-            return INT_MIN;
-        }
-
-        if(dp[r][c] != INT_MIN) {
-            return dp[r][c];
-        }
-
-        //try right
-        int bestScore = INT_MIN;
+    int resolveRight(int r, int c, vector<vector<int>>& grid, vector<int>& dp) {
         int val = grid[r][c];
-        int rGain = 1;
-        if(r + rGain < grid.size()) {
-            int rVal = grid[r+rGain][c];
-            int delta = rVal - val;
-            int rScore = call(r + rGain, c, grid);
-            if(rScore < 0) {
-                rScore = 0;
-            }
-            int localScore = rScore + delta;
-            bestScore = max(bestScore, localScore);
-        }
         int cGain = 1;
-        if( c + cGain < dp.front().size() ){
-            int cVal = grid[r][c+cGain];
-            int delta = cVal - val;
-            int cScore = call(r, c+cGain, grid);
-            if(cScore < 0) {
-                cScore = 0;
-            }
-            int localScore = cScore + delta;
-            bestScore = max(bestScore, localScore);
+        int cVal = grid[r][c+cGain];
+        int delta = cVal - val;
+        int cScore = dp[c+cGain];
+        if(cScore < 0) {
+            cScore = 0;
         }
-
-        dp[r][c] = bestScore;
-        return bestScore;
+        int localScore = cScore + delta;
+        return localScore;
     }
+    int resolveBottom(int r, int c, vector<vector<int>>& grid, vector<int>& dp) {
+        int rGain = 1;
+        int val = grid[r][c];
+        int rVal = grid[r+rGain][c];
+        int delta = rVal - val;
+        int rScore = dp[c];
+        if(rScore < 0) {
+            rScore = 0;
+        }
+        int localScore = rScore + delta;
+        return localScore;
+    }
+
+    //right and below
 public:
     int maxScore(vector<vector<int>>& grid) {
-        dp.resize(grid.size(), vector<int>(grid.front().size(), INT_MIN));
+
+        vector<int> dp(grid.front().size());
+
 
         int best = INT_MIN;
-        for(int r = 0; r < grid.size(); r++) {
-            for(int c = 0; c < grid.front().size(); c++) {
-                int score = call(r, c, grid);
-                best = max(best, score);
+        dp.back() = INT_MIN;
+        for(int c = grid.front().size() - 2; c >= 0; c--) {
+            int amount = resolveRight(grid.size() - 1, c, grid, dp);
+            dp[c] = amount;
+            best = max(best, amount);
+        }
+
+        for(int r = grid.size() - 2; r >= 0; r--) {
+            int rightMost = resolveBottom(r, grid.front().size() - 1, grid, dp);
+            dp.back() = rightMost;
+            best = max(best, rightMost);
+            for(int c = grid.front().size() - 2; c>=0; c--) {
+                int right = resolveRight(r, c, grid, dp);
+                int below = resolveBottom(r, c, grid, dp);
+
+                int localRes = max(right, below);
+                dp[c] = localRes;
+                best = max(best, localRes);
             }
         }
 
