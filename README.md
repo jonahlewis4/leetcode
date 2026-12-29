@@ -1496,6 +1496,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2460-apply-operations-to-an-array](https://github.com/jonahlewis4/leetcode/tree/master/2460-apply-operations-to-an-array) |
 | [2692-take-gifts-from-the-richest-pile](https://github.com/jonahlewis4/leetcode/tree/master/2692-take-gifts-from-the-richest-pile) |
 | [2810-faulty-keyboard](https://github.com/jonahlewis4/leetcode/tree/master/2810-faulty-keyboard) |
+| [3324-find-the-sequence-of-strings-appeared-on-the-screen](https://github.com/jonahlewis4/leetcode/tree/master/3324-find-the-sequence-of-strings-appeared-on-the-screen) |
 | [3433-count-mentions-per-user](https://github.com/jonahlewis4/leetcode/tree/master/3433-count-mentions-per-user) |
 | [3498-reverse-degree-of-a-string](https://github.com/jonahlewis4/leetcode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3600-find-the-k-th-character-in-string-game-i](https://github.com/jonahlewis4/leetcode/tree/master/3600-find-the-k-th-character-in-string-game-i) |
@@ -1767,6 +1768,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3194-find-words-containing-character](https://github.com/jonahlewis4/leetcode/tree/master/3194-find-words-containing-character) |
 | [3195-separate-black-and-white-balls](https://github.com/jonahlewis4/leetcode/tree/master/3195-separate-black-and-white-balls) |
 | [3280-convert-date-to-binary](https://github.com/jonahlewis4/leetcode/tree/master/3280-convert-date-to-binary) |
+| [3324-find-the-sequence-of-strings-appeared-on-the-screen](https://github.com/jonahlewis4/leetcode/tree/master/3324-find-the-sequence-of-strings-appeared-on-the-screen) |
 | [3333-find-the-original-typed-string-ii](https://github.com/jonahlewis4/leetcode/tree/master/3333-find-the-original-typed-string-ii) |
 | [3340-check-balanced-string](https://github.com/jonahlewis4/leetcode/tree/main/3340-check-balanced-string/) | Easy |
 | [3360-minimum-deletions-to-make-string-k-special](https://github.com/jonahlewis4/leetcode/tree/master/3360-minimum-deletions-to-make-string-k-special) |
